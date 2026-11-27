@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TOSHOP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <h2>TOSHOP</h2>
+        <div>
+            <a href="#home">Home</a>
+            <a href="#product">Product</a>
+            <a href="#about">About</a>
+            <button onclick="toggleCart()">🛒 <span id="count">0</span></button>
+        </div>
+    </nav>
+
+    <header id="home">
+        <h1>Welcome to TOSHOP</h1>
+        <p>Belanja mudah dan harga bersahabat!</p>
+    </header>
+
+    <main id="product">
+        <h2>Katalog Produk</h2>
+
+        <input type="text" id="search"
+            placeholder="Cari produk..." oninput="searchProduct()">
+
+        <p id="status">Loading...</p>
+        <div id="menus"></div>
+    </main>
+
+    <section id="about">
+        <h2>Tentang TOSHOP</h2>
+        <p>Tempat belanja online mudah dan praktis.</p>
+    </section>
+
+    <div id="cart">
+        <button onclick="toggleCart()">✖ Tutup</button>
+        <h2>Keranjang</h2>
+        <div id="cartItems"></div>
+        <h3>Total: <span id="total">Rp0</span></h3>
+        <button onclick="checkout()">Pesan Sekarang</button>
+    </div>
+
+    <footer>© 2026 TOSHOP</footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
